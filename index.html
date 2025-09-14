@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css"/>
+  
+</head>
+
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="https://res.cloudinary.com/dftoyl8pi/image/upload/v1757600887/logo_moa9qo.png" class="logo"/>
+      <h1>Expense Tracker & Finance Manager</h1>
+    </div>
+    <button id="logoutBtn" class="logout-btn">Logout</button>
+  </header>
+
+  <main id="app">
+    <section class="card">
+      <h2>Add Transaction</h2>
+      <form id="transaction-form">
+        <input type="text" id="description" placeholder="Description" required />
+        <input type="number" id="amount" placeholder="Amount" required />
+        <select id="type">
+          <option value="income">Income</option>
+          <option value="expense">Expense</option>
+        </select>
+        <input type="date" id="date" required />
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Daily Records</h2>
+      <ul id="transaction-list"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Monthly Summary</h2>
+      <p>Total Income: <span id="total-income">0</span></p>
+      <p>Total Expenses: <span id="total-expenses">0</span></p>
+      <p>Savings: <span id="savings">0</span></p>
+    </section>
+
+    <section class="card">
+      <h2>Calendar Records</h2>
+      <input type="month" id="month-picker"/>
+      <ul id="calendar-list"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Analysis Chart</h2>
+      <canvas id="chart"></canvas>
+    </section>
+
+    <div class="reminder-card card">
+      <h2>📅 Reminders</h2>
+      <form id="reminder-form">
+        <input type="text" id="reminderDesc" placeholder="Reminder (e.g., Hostel Fee)" required />
+        <input type="number" id="reminderAmount" placeholder="Amount" required />
+        <input type="date" id="reminderDate" required />
+        <button type="submit">Add Reminder</button>
+      </form>
+      <ul id="reminderList"></ul>
+      <p id="reminderWarning" style="color: red; font-weight: bold;"></p>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

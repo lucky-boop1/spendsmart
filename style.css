@@ -1,0 +1,150 @@
+/* General */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  margin: 0;
+  padding: 0;
+}
+.auth-header {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.auth-header img {
+  width: 80px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.auth-header h1 {
+  font-size: 2em;
+  
+}
+
+header {
+  text-align: center;
+  
+  padding: 30px;
+  color: rgb(22, 1, 1);
+  position: relative;
+}
+
+header .logo {
+  width: 60px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.logout-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.logout-btn:hover {
+  background: #cc0000;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* Inputs and Buttons */
+input, select, button {
+  margin: 5px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #010413;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #764ba2;
+}
+
+/* Lists */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+li.income { background: #d4edda; color: #155724; }
+li.expense { background: #f8d7da; color: #721c24; }
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Reminder list */
+#reminderList li {
+  margin: 8px 0;
+  padding: 12px;
+  background: linear-gradient(135deg, #d4fc79, #96e6a1);
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+}
+
+/* Auth Box */
+.auth-box {
+  max-width: 80%;
+
+  margin: 100px auto;
+  text-align: center;
+}
+
+.toggle-link {
+  margin-top: 20px;
+}
+.logo{
+  width:20px;
+  height:60px;
+}
+.container {
+  display: flex !important;
+  justify-content: center !important;   /* brings them together */
+  align-items: center !important;       /* aligns vertically */
+  gap: 10px !important;                 /* adjust spacing manually */
+}

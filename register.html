@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register -spendsmart-Expense Tracker</title>
+  <link rel="stylesheet" href="style.css"/>
+  
+</head>
+
+<body>
+  <header class="auth-header">
+    <img src="https://res.cloudinary.com/dftoyl8pi/image/upload/v1757600887/logo_moa9qo.png" alt="Logo" />
+    <h1>Expense Tracker & Finance Manager</h1>
+  </header>
+
+  <section class="card auth-box">
+    <h2>Register</h2>
+    <form id="register-form">
+      <input type="text" id="reg-username" placeholder="Username" required />
+      <input type="password" id="reg-password" placeholder="Password" required />
+      <button type="submit">Register</button>
+    </form>
+    <p class="toggle-link"><a href="login.html">Already have an account? Login</a></p>
+  </section>
+
+  <script>
+    document.getElementById("register-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const username = document.getElementById("reg-username").value.trim();
+      const password = document.getElementById("reg-password").value.trim();
+
+      if (!username || !password) return alert("Please fill all fields.");
+
+      const storedUsers = JSON.parse(localStorage.getItem("users")) || {};
+
+      if (storedUsers[username]) {
+        alert("Username already exists. Please login.");
+        window.location.href = "login.html";
+        return;
+      }
+
+      storedUsers[username] = { username, password };
+      localStorage.setItem("users", JSON.stringify(storedUsers));
+
+      alert("Registration successful! Please login.");
+      window.location.href = "login.html";
+    });
+  </script>
+</body>
+
+</html>
